@@ -16,3 +16,6 @@ Output
 _© 2022 XYZ, Inc._
 
 <!-- Fixed typo: corrected spelling -->
+
+
+<!-- Revert note: Reviewed and validated simple interest formula -->
